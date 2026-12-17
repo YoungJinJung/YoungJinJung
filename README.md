@@ -1,22 +1,32 @@
-<div align="center">
+# Hi, I'm Youngjin Jung (zerone) 👋
 
-# Hi, I'm zerone 👋
+**Platform Engineer at LinqAlpha · Kubernetes contributor**
 
-**Platform Engineering · Cloud Infrastructure · Open Source**
+I build open-source tools for deploying services on AWS, investigating rollouts, and running AI agents on Kubernetes.
 
-I enjoy solving large-scale technical challenges and modernizing legacy systems.
+**Start here** → [Watch the 60-second EKS sandbox demo](https://github.com/YoungJinJung/agent-sandbox-on-eks/blob/HEAD/demo/media/AWS_Community_Day_2026_demo_v18.mp4) or [explore the architecture](https://github.com/YoungJinJung/agent-sandbox-on-eks/blob/HEAD/docs/architecture.md).
 
-[![Blog](https://img.shields.io/badge/Tech_Blog-181717?style=for-the-badge&logo=tistory&logoColor=white)](https://zerone-code.tistory.com)
+## What I'm building
 
-## Tech Stack
+| Project | What you can do with it |
+| --- | --- |
+| [Unic](https://github.com/DevopsArtFactory/unic) | Investigate AWS deployments from your terminal or connect an AI agent through read-only MCP tools. |
+| [Agent Sandbox on EKS](https://github.com/YoungJinJung/agent-sandbox-on-eks) | Run MCP tools in disposable sandboxes and test which network destinations they can reach. |
+| [Tenet](https://github.com/DevopsArtFactory/tenet) | Manage ECS deployments across AWS accounts from Git and track rollout progress. |
+| [Spotter](https://github.com/spotter-agent/spotter) | Monitor coding agents as they work and catch mistakes early. |
 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+## Open-source contributions
 
-## GitHub Stats
+In [Kubernetes SIGs · Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox/pulls?q=is%3Apr+author%3AYoungJinJung+is%3Amerged), I added file metadata support to [sandboxd](https://github.com/kubernetes-sigs/agent-sandbox/pull/2269) and the [TypeScript SDK](https://github.com/kubernetes-sigs/agent-sandbox/pull/2292), and [isolated gateway tokens per sandbox](https://github.com/kubernetes-sigs/agent-sandbox/pull/2263) in the OpenClaw example.
 
-![GitHub profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YoungJinJung&theme=github_dark)
+More contributions → [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3AYoungJinJung) · [Goployer](https://github.com/DevopsArtFactory/goployer/pulls?q=is%3Apr+author%3AYoungJinJung)
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YoungJinJung&theme=github_dark" alt="GitHub stats" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YoungJinJung&theme=github_dark" alt="Top languages by repository" width="49%" />
+## Talks & writing · 한국어
 
-</div>
+- [Agent Sandbox와 Amazon EKS로 만드는 격리형 AI 도구 실행 환경](https://github.com/YoungJinJung/agent-sandbox-on-eks) · AWS Community Day
+- [Terraform State는 안전한가요? State에 Secrets을 남기지 않는 방법](https://zerone-code.tistory.com/20)
+- [AWS Summit Seoul 2024 세션 발표 Postmortem](https://zerone-code.tistory.com/15)
+
+**Tools I use** · Go · Kubernetes · AWS · Terraform · Python · TypeScript
+
+[Read my engineering blog →](https://zerone-code.tistory.com/)
