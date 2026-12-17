@@ -36,3 +36,5 @@ More contributions → [Goployer](https://github.com/DevopsArtFactory/goployer/p
 **Tools I use** · Go · Kubernetes · AWS · Terraform · Python · TypeScript
 
 [Read my engineering blog →](https://zerone-code.tistory.com/)
+
+[![committers.top badge](https://user-badge.committers.top/south_korea_public/YoungJinJung.svg)](https://user-badge.committers.top/south_korea_public/YoungJinJung)
