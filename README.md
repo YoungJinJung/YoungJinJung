@@ -37,4 +37,4 @@ More contributions → [Goployer](https://github.com/DevopsArtFactory/goployer/p
 
 [Read my engineering blog →](https://zerone-code.tistory.com/)
 
-[![committers.top badge](https://user-badge.committers.top/south_korea_public/YoungJinJung.svg)](https://user-badge.committers.top/south_korea_public/YoungJinJung)
+<!-- [![committers.top badge](https://user-badge.committers.top/south_korea_public/YoungJinJung.svg)](https://user-badge.committers.top/south_korea_public/YoungJinJung) -->
