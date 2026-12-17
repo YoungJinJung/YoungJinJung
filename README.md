@@ -1,6 +1,6 @@
 # Hi, I'm Youngjin Jung (zerone) 👋
 
-**Platform Engineer at LinqAlpha · Kubernetes contributor**
+**Platform Engineer at LinqAlpha · Kubernetes Agent Sandbox & OpenSandbox contributor**
 
 I build open-source tools for deploying services on AWS, investigating rollouts, and running AI agents on Kubernetes.
 
@@ -17,9 +17,15 @@ I build open-source tools for deploying services on AWS, investigating rollouts,
 
 ## Open-source contributions
 
-In [Kubernetes SIGs · Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox/pulls?q=is%3Apr+author%3AYoungJinJung+is%3Amerged), I added file metadata support to [sandboxd](https://github.com/kubernetes-sigs/agent-sandbox/pull/2269) and the [TypeScript SDK](https://github.com/kubernetes-sigs/agent-sandbox/pull/2292), and [isolated gateway tokens per sandbox](https://github.com/kubernetes-sigs/agent-sandbox/pull/2263) in the OpenClaw example.
+### [Kubernetes SIGs · Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox/pulls?q=is%3Apr+author%3AYoungJinJung+is%3Amerged)
 
-More contributions → [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3AYoungJinJung) · [Goployer](https://github.com/DevopsArtFactory/goployer/pulls?q=is%3Apr+author%3AYoungJinJung)
+I added file metadata support to [sandboxd](https://github.com/kubernetes-sigs/agent-sandbox/pull/2269) and the [TypeScript SDK](https://github.com/kubernetes-sigs/agent-sandbox/pull/2292), and [isolated gateway tokens per sandbox](https://github.com/kubernetes-sigs/agent-sandbox/pull/2263) in the OpenClaw example.
+
+### [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3AYoungJinJung+is%3Amerged)
+
+I improved how `execd` validates requests and reports errors. It now rejects [timeouts that overflow Go’s time.Duration](https://github.com/opensandbox-group/OpenSandbox/pull/3693), returns HTTP 400 for [invalid terminal working directories](https://github.com/opensandbox-group/OpenSandbox/pull/3681), and reports [uploads to a directory](https://github.com/opensandbox-group/OpenSandbox/pull/3553) as client errors in isolated sessions.
+
+More contributions → [Goployer](https://github.com/DevopsArtFactory/goployer/pulls?q=is%3Apr+author%3AYoungJinJung)
 
 ## Talks & writing · 한국어
 
